@@ -2,15 +2,8 @@
 {
     partial class Form1
     {
-        /// <summary>
-        ///  Required designer variable.
-        /// </summary>
         private System.ComponentModel.IContainer components = null;
 
-        /// <summary>
-        ///  Clean up any resources being used.
-        /// </summary>
-        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
         protected override void Dispose(bool disposing)
         {
             if (disposing && (components != null))
@@ -22,10 +15,6 @@
 
         #region Windows Form Designer generated code
 
-        /// <summary>
-        ///  Required method for Designer support - do not modify
-        ///  the contents of this method with the code editor.
-        /// </summary>
         private void InitializeComponent()
         {
             textDisplay = new TextBox();
@@ -47,6 +36,8 @@
             buttonCLEAR = new Button();
             buttonZNAK = new Button();
             buttonTOCHKA = new Button();
+            buttonGeoDirect = new Button();
+            buttonGeoClear = new Button();
             SuspendLayout();
             // 
             // textDisplay
@@ -260,11 +251,35 @@
             buttonTOCHKA.UseVisualStyleBackColor = true;
             buttonTOCHKA.Click += buttonTOCHKA_Click;
             // 
+            // buttonGeoDirect
+            // 
+            buttonGeoDirect.Font = new Font("Segoe UI", 9F, FontStyle.Regular, GraphicsUnit.Point, 204);
+            buttonGeoDirect.Location = new Point(333, 321);
+            buttonGeoDirect.Name = "buttonGeoDirect";
+            buttonGeoDirect.Size = new Size(67, 70);
+            buttonGeoDirect.TabIndex = 19;
+            buttonGeoDirect.Text = "ГЕО";
+            buttonGeoDirect.UseVisualStyleBackColor = true;
+            buttonGeoDirect.Click += buttonGeoDirect_Click;
+            // 
+            // buttonGeoClear
+            // 
+            buttonGeoClear.Font = new Font("Segoe UI", 8F, FontStyle.Regular, GraphicsUnit.Point, 204);
+            buttonGeoClear.Location = new Point(333, 397);
+            buttonGeoClear.Name = "buttonGeoClear";
+            buttonGeoClear.Size = new Size(67, 70);
+            buttonGeoClear.TabIndex = 20;
+            buttonGeoClear.Text = "СБРОС";
+            buttonGeoClear.UseVisualStyleBackColor = true;
+            buttonGeoClear.Click += buttonGeoClear_Click;
+            // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(424, 537);
+            Controls.Add(buttonGeoClear);
+            Controls.Add(buttonGeoDirect);
             Controls.Add(buttonTOCHKA);
             Controls.Add(buttonZNAK);
             Controls.Add(buttonCLEAR);
@@ -316,5 +331,7 @@
         private Button buttonCLEAR;
         private Button buttonZNAK;
         private Button buttonTOCHKA;
+        private Button buttonGeoDirect;
+        private Button buttonGeoClear;
     }
 }
